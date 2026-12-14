@@ -8,7 +8,7 @@
   },
   "RIHAN": {
     "password": "7ff9db95f5fad7abe8c63ee47c094a1df09a15ffa2410ea53078a62e0cb3b985",
-    "is_admin": false,
+    "is_admin": true,
     "credits": 999999999999999983222744,
     "guilds": [
       {
