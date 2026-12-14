@@ -4,8 +4,8 @@ NEXT-GENERATION PYTHON PROJECT
 
 <p align="center">
   <img src="rihan-focus-theme.jpg"/>
-  <img src="https://img.shields.io/badge/POWERED_BY-PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/STATUS-DEVELOPMENT-orange?style=for-the-badge"/>
+  <img src="rihan-focus-theme.jpg"/>
+  <img src="rihan-focus-theme.jpg"/>
 </p><p align="center">
   <b>A Modern Python-Based Project Built for Performance, Flexibility and Reliability.</b>
 </p>---
