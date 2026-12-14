@@ -2320,6 +2320,32 @@ loadMe().then(()=>{ loadBots(); checkNotices(); });
  window.addEventListener('resize',update,{passive:true});update();
 })();
 
+<script>
+(function () {
+  var INF = '∞';
+  function isNum(el) {
+    return el && el.children.length === 0 && /^\s*[\d.,]+\s*$/.test(el.textContent);
+  }
+  function paint() {
+    document.querySelectorAll('body *').forEach(function (el) {
+      if (el.children.length === 0 && /current balance/i.test(el.textContent)) {
+        var box = el.closest('div');
+        for (var i = 0; i < 4 && box; i++, box = box.parentElement) {
+          var hit = [].slice.call(box.querySelectorAll('*')).filter(isNum);
+          if (hit.length) { hit[0].textContent = INF; break; }
+        }
+      }
+    });
+    var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), n;
+    while ((n = w.nextNode())) {
+      if (/\d/.test(n.nodeValue) && /\bcredits?\b/i.test(n.nodeValue) && !/\$/.test(n.nodeValue)) {
+        n.nodeValue = n.nodeValue.replace(/\d+/g, INF);
+      }
+    }
+  }
+  document.addEventListener('DOMContentLoaded', paint);
+  setInterval(paint, 800);
+})();
 </script>
 </body>
 </html>
