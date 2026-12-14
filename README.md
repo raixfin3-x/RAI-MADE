@@ -1,4 +1,4 @@
-<div align="center"><img src="assets/rihan-focus-theme.jpg" width="100%" alt="RAI-MADE Focus Theme Banner"/><br/>⚡ RAI-MADE
+<div align="center"><img src="assets/rihan-focus-theme.jpg" width="100%" alt="RAI-MADE Focus Theme Banner"/><br/>⚡ RIHAN-MADE
 
 𝙁𝙊𝘾𝙐𝙎 • 𝘿𝙄𝙎𝘾𝙄𝙋𝙇𝙄𝙉𝙀 • 𝙂𝙍𝙊𝙒𝙏𝙃
 
