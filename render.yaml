@@ -1,12 +1,12 @@
 services:
   - type: web
-    name: rai-made
+    name: rai-10-k
     runtime: python
-    plan: starter
+    plan: free
+    region: singapore
     buildCommand: pip install -r requirements.txt
     startCommand: python app.py
     autoDeploy: true
     envVars:
-      - key: PYTHON_VERSION
-        value: 3.11.11
-        
+      - key: ADMIN_PASSWORD
+        sync: false
