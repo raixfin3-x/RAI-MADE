@@ -3,7 +3,7 @@
 NEXT-GENERATION PYTHON PROJECT
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PROJECT-RIHAN--MADE-00D9FF?style=for-the-badge"/>
+  <img src="rihan-focus-theme.jpg"/>
   <img src="https://img.shields.io/badge/POWERED_BY-PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/STATUS-DEVELOPMENT-orange?style=for-the-badge"/>
 </p><p align="center">
